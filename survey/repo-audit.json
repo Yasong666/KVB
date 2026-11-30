@@ -1,0 +1,52 @@
+{
+  "LMCache/LMCache": {
+    "url": "https://github.com/LMCache/LMCache",
+    "branch": "dev",
+    "license": "Apache-2.0"
+  },
+  "DerekHJH/epic": {
+    "url": "https://github.com/DerekHJH/epic",
+    "branch": "main",
+    "license": "Apache-2.0"
+  },
+  "sands-lab/ACache": {
+    "url": "https://github.com/sands-lab/ACache",
+    "branch": "main",
+    "license": "Apache-2.0"
+  },
+  "WhybeBubble/cachecraft-reproduction": {
+    "url": "https://github.com/WhybeBubble/cachecraft-reproduction",
+    "branch": "main",
+    "license": null
+  },
+  "FastMAS/KVCOMM": {
+    "url": "https://github.com/FastMAS/KVCOMM",
+    "branch": "main",
+    "license": null
+  },
+  "chaoyij/KVPR": {
+    "url": "https://github.com/chaoyij/KVPR",
+    "branch": "main",
+    "license": null
+  },
+  "ByteDance-Seed/ShadowKV": {
+    "url": "https://github.com/ByteDance-Seed/ShadowKV",
+    "branch": "main",
+    "license": "Apache-2.0"
+  },
+  "horseee/dKV-Cache": {
+    "url": "https://github.com/horseee/dKV-Cache",
+    "branch": "main",
+    "license": null
+  },
+  "UChi-JCL/CacheGen": {
+    "url": "https://github.com/UChi-JCL/CacheGen",
+    "branch": "main",
+    "license": null
+  },
+  "SJTU-Storage-Lab/CacheSlide": {
+    "url": "https://github.com/SJTU-Storage-Lab/CacheSlide",
+    "branch": "main",
+    "license": "Apache-2.0"
+  }
+}

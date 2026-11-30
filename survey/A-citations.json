@@ -1,0 +1,166 @@
+{
+  "CacheBlend": {
+    "url": "https://api.openalex.org/works?filter=title.search%3ACacheBlend&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4408848702",
+        "display_name": "CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion",
+        "doi": "https://doi.org/10.1145/3689031.3696098",
+        "cited_by_count": 469
+      },
+      {
+        "id": "https://openalex.org/W7140127569",
+        "display_name": "CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion",
+        "doi": "https://doi.org/10.1145/3790254",
+        "cited_by_count": 6
+      }
+    ]
+  },
+  "Cache-Craft: Managing Chunk-Caches": {
+    "url": "https://api.openalex.org/works?filter=title.search%3ACache-Craft%3A+Managing+Chunk-Caches&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4411403197",
+        "display_name": "Cache-Craft: Managing Chunk-Caches for Efficient Retrieval-Augmented Generation",
+        "doi": "https://doi.org/10.1145/3725273",
+        "cited_by_count": 94
+      }
+    ]
+  },
+  "EPIC: Efficient Position-Independent": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AEPIC%3A+Efficient+Position-Independent&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4404088579",
+        "display_name": "EPIC: Efficient Position-Independent Caching for Serving Large Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2410.15332",
+        "cited_by_count": 121
+      }
+    ]
+  },
+  "ProphetKV": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AProphetKV&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W7127607560",
+        "display_name": "ProphetKV: User-Query-Driven Selective Recomputation for Efficient KV Cache Reuse in Retrieval-Augmented Generation",
+        "doi": "https://doi.org/10.48550/arxiv.2602.02579",
+        "cited_by_count": 24
+      }
+    ]
+  },
+  "RelaxKV": {
+    "url": "https://api.openalex.org/works?filter=title.search%3ARelaxKV&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W7214770294",
+        "display_name": "RelaxKV: Recomputation Guided by the Query with Sparse Context Attention for Efficient KV Cache Reuse",
+        "doi": "https://doi.org/10.48550/arxiv.2609.33503",
+        "cited_by_count": 2
+      }
+    ]
+  },
+  "MEPIC: Memory Efficient Position Independent": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AMEPIC%3A+Memory+Efficient+Position+Independent&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4417531184",
+        "display_name": "MEPIC: Memory Efficient Position Independent Caching for LLM Serving",
+        "doi": "https://doi.org/10.48550/arxiv.2512.16822",
+        "cited_by_count": 13
+      }
+    ]
+  },
+  "KVShare: Efficient": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AKVShare%3A+Efficient&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4417092586",
+        "display_name": "KVShare: An LLM Service System with Efficient and Effective Multi-Tenant KV Cache Reuse",
+        "doi": "https://doi.org/10.48550/arxiv.2503.16525",
+        "cited_by_count": 70
+      }
+    ]
+  },
+  "QCFuse": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AQCFuse&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W7154014898",
+        "display_name": "QCFuse: Query-Centric Cache Fusion for Efficient RAG Inference",
+        "doi": "https://doi.org/10.48550/arxiv.2604.08585",
+        "cited_by_count": 1
+      },
+      {
+        "id": "https://openalex.org/W7163638869",
+        "display_name": "QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving",
+        "doi": "https://doi.org/10.48550/arxiv.2606.05875",
+        "cited_by_count": 6
+      }
+    ]
+  },
+  "Fuser:": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AFuser%3A&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W2015531630",
+        "display_name": "Degenerative Spondylolisthesis: To Fuse or Not to Fuse",
+        "doi": "https://doi.org/10.1097/00007632-198504000-00018",
+        "cited_by_count": 141
+      },
+      {
+        "id": "https://openalex.org/W2145923012",
+        "display_name": "To fuse or not to fuse: What is your purpose?",
+        "doi": "https://doi.org/10.1002/pro.2356",
+        "cited_by_count": 179
+      },
+      {
+        "id": "https://openalex.org/W2604964870",
+        "display_name": "To FUSE or not to FUSE: performance of user-space file systems",
+        "doi": null,
+        "cited_by_count": 201
+      },
+      {
+        "id": "https://openalex.org/W2129032725",
+        "display_name": "Lighting the fuse at fertilization",
+        "doi": "https://doi.org/10.1242/dev.117.1.1",
+        "cited_by_count": 336
+      },
+      {
+        "id": "https://openalex.org/W2167551641",
+        "display_name": "On the Mechanism of Cationic Amphiphile-mediated Transfection. To Fuse or not to Fuse: Is that the Question?",
+        "doi": "https://doi.org/10.1007/s00232-002-1015-7",
+        "cited_by_count": 181
+      },
+      {
+        "id": "https://openalex.org/W2156754173",
+        "display_name": "The Machines that Divide and Fuse Mitochondria",
+        "doi": "https://doi.org/10.1146/annurev.biochem.76.071905.090048",
+        "cited_by_count": 915
+      },
+      {
+        "id": "https://openalex.org/W2926300559",
+        "display_name": "How cells fuse",
+        "doi": "https://doi.org/10.1083/jcb.201901017",
+        "cited_by_count": 215
+      },
+      {
+        "id": "https://openalex.org/W1966123827",
+        "display_name": "To fuse or not to fuse?",
+        "doi": "https://doi.org/10.1016/s0006-3495(93)81230-x",
+        "cited_by_count": 5
+      }
+    ]
+  },
+  "FusionRAG": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AFusionRAG&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W7211915444",
+        "display_name": "FusionRAG-Ex: An Interactive RAG Framework with Retrieval and Confidence-Aware Explanations",
+        "doi": "https://doi.org/10.1007/978-3-032-37685-5_25",
+        "cited_by_count": 0
+      }
+    ]
+  }
+}

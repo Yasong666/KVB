@@ -1,0 +1,104 @@
+{
+  "AdaCache: Adaptive Caching and Context": [
+    {
+      "id": "https://openalex.org/W7236512002",
+      "display_name": "AdaCache: Adaptive Caching and Context Augmentation for Efficient LLM Serving",
+      "cited_by_count": 1,
+      "doi": null
+    }
+  ],
+  "Attention-Aware Accurate KV Cache Fusion": [
+    {
+      "id": "https://openalex.org/W7106683035",
+      "display_name": "A3: Attention-Aware Accurate KV Cache Fusion for Fast Large Language Model Serving",
+      "cited_by_count": 9,
+      "doi": "https://doi.org/10.18653/2026.emnlp-main.113"
+    }
+  ],
+  "SAFE-KV: Causal Suffix": [
+    {
+      "id": "https://openalex.org/W7221781624",
+      "display_name": "SAFE-KV: Causal Suffix Repair for Behavior-Preserving Non-Prefix KV Cache Reuse in RAG",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.18653/2026.findings-aacl.155"
+    }
+  ],
+  "CacheSlide": [],
+  "FusioN:": [
+    {
+      "id": "https://openalex.org/W2087870820",
+      "display_name": "Fusion peptides and the mechanism of viral fusion",
+      "cited_by_count": 290,
+      "doi": "https://doi.org/10.1016/s0005-2736(03)00169-x"
+    },
+    {
+      "id": "https://openalex.org/W4210958643",
+      "display_name": "Membrane Fusion",
+      "cited_by_count": 1723,
+      "doi": "https://doi.org/10.1016/s0092-8674(03)00112-0"
+    },
+    {
+      "id": "https://openalex.org/W1565102206",
+      "display_name": "From data fusion to knowledge fusion",
+      "cited_by_count": 284,
+      "doi": "https://doi.org/10.14778/2732951.2732962"
+    }
+  ],
+  "From Prefix Cache to Fusion": [
+    {
+      "id": "https://openalex.org/W7125280553",
+      "display_name": "From Prefix Cache to Fusion RAG Cache: Accelerating LLM Inference in Retrieval-Augmented Generation",
+      "cited_by_count": 12,
+      "doi": "https://doi.org/10.1145/3786655"
+    }
+  ],
+  "Position-Independent Caching": [
+    {
+      "id": "https://openalex.org/W4404088579",
+      "display_name": "EPIC: Efficient Position-Independent Caching for Serving Large Language Models",
+      "cited_by_count": 121,
+      "doi": "https://doi.org/10.48550/arxiv.2410.15332"
+    },
+    {
+      "id": "https://openalex.org/W7164507254",
+      "display_name": "MiniPIC: Flexible Position-Independent Caching in <100LOC",
+      "cited_by_count": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2606.13126"
+    },
+    {
+      "id": "https://openalex.org/W7127419111",
+      "display_name": "You Need an Encoder for Native Position-Independent Caching",
+      "cited_by_count": 8,
+      "doi": "https://doi.org/10.48550/arxiv.2602.01519"
+    }
+  ],
+  "Speculative Knowledge": [
+    {
+      "id": "https://openalex.org/W2774685358",
+      "display_name": "Implicit, explicit and speculative knowledge",
+      "cited_by_count": 29,
+      "doi": "https://doi.org/10.1016/j.artint.2017.11.004"
+    },
+    {
+      "id": "https://openalex.org/W3115836611",
+      "display_name": "An Archaeology of Contemporary Speculative Knowledge",
+      "cited_by_count": 1,
+      "doi": null
+    },
+    {
+      "id": "https://openalex.org/W4414276602",
+      "display_name": "The Weird Internet and Speculative Knowledge",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.1515/9783111316857-038"
+    }
+  ],
+  "RAGBoost": [],
+  "RAGCache": [
+    {
+      "id": "https://openalex.org/W4414371540",
+      "display_name": "RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation",
+      "cited_by_count": 325,
+      "doi": "https://doi.org/10.1145/3768628"
+    }
+  ]
+}

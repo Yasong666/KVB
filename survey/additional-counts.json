@@ -1,0 +1,44 @@
+{
+  "ShadowKV: KV Cache": [
+    {
+      "id": "https://openalex.org/W4404340748",
+      "display_name": "ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference",
+      "doi": "https://doi.org/10.48550/arxiv.2410.21465",
+      "cited_by_count": 188
+    },
+    {
+      "id": "https://openalex.org/W7164344541",
+      "display_name": "ShadowKV Method for Multimodal Retrieval Accuracy with Restricted KV Cache",
+      "doi": "https://doi.org/10.5281/zenodo.20636527",
+      "cited_by_count": 0
+    }
+  ],
+  "dKV-Cache: The Cache": [
+    {
+      "id": "https://openalex.org/W4415329327",
+      "display_name": "dKV-Cache: The Cache for Diffusion Language Models",
+      "doi": "https://doi.org/10.52202/085713-4984",
+      "cited_by_count": 215
+    },
+    {
+      "id": "https://openalex.org/W7225157138",
+      "display_name": "dKV Forcing: Separating Generation and Memory Representations through a Differentiable KV Cache",
+      "doi": "https://doi.org/10.48550/arxiv.2611.01648",
+      "cited_by_count": 0
+    },
+    {
+      "id": "https://openalex.org/W7170859214",
+      "display_name": "DKV: Anchor + Low-Rank Differential KV-Cache Compression for Scalable Long-Context Inference",
+      "doi": "https://doi.org/10.5281/zenodo.21539109",
+      "cited_by_count": 0
+    }
+  ],
+  "Fast State Restoration in LLM Serving": [
+    {
+      "id": "https://openalex.org/W4408844835",
+      "display_name": "Fast State Restoration in LLM Serving with HCache",
+      "doi": "https://doi.org/10.1145/3689031.3696072",
+      "cited_by_count": 82
+    }
+  ]
+}

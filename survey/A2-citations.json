@@ -1,0 +1,129 @@
+{
+  "DroidSpeak": {
+    "url": "https://api.openalex.org/works?filter=title.search%3ADroidSpeak&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4404432441",
+        "display_name": "DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving",
+        "doi": "https://doi.org/10.48550/arxiv.2411.02820",
+        "cited_by_count": 62
+      }
+    ]
+  },
+  "KVCOMM: Online": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AKVCOMM%3A+Online&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4415273654",
+        "display_name": "KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems",
+        "doi": "https://doi.org/10.52202/085713-0605",
+        "cited_by_count": 89
+      }
+    ]
+  },
+  "KVLink:": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AKVLink%3A&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4414836780",
+        "display_name": "KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse",
+        "doi": "https://doi.org/10.52202/085713-4461",
+        "cited_by_count": 109
+      }
+    ]
+  },
+  "From Prefix Cache to Fusion RAG Cache": {
+    "url": "https://api.openalex.org/works?filter=title.search%3AFrom+Prefix+Cache+to+Fusion+RAG+Cache&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W7125280553",
+        "display_name": "From Prefix Cache to Fusion RAG Cache: Accelerating LLM Inference in Retrieval-Augmented Generation",
+        "doi": "https://doi.org/10.1145/3786655",
+        "cited_by_count": 12
+      }
+    ]
+  },
+  "CacheSlide: Unlocking": {
+    "url": "https://api.openalex.org/works?filter=title.search%3ACacheSlide%3A+Unlocking&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": []
+  },
+  "PAL-KV": {
+    "url": "https://api.openalex.org/works?filter=title.search%3APAL-KV&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W2979253583",
+        "display_name": "The 220 kV Main Transformer Differential Quick-break Protection Pal Operation Analysis",
+        "doi": null,
+        "cited_by_count": 0
+      }
+    ]
+  },
+  "Red-Knot": {
+    "url": "https://api.openalex.org/works?filter=title.search%3ARed-Knot&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W4390902852",
+        "display_name": "Red Knot",
+        "doi": "https://doi.org/10.5810/kentucky/9780813198989.003.0014",
+        "cited_by_count": 0
+      },
+      {
+        "id": "https://openalex.org/W4255206947",
+        "display_name": "Red Knot",
+        "doi": "https://doi.org/10.2307/j.ctv301dfb.13",
+        "cited_by_count": 0
+      },
+      {
+        "id": "https://openalex.org/W2318924952",
+        "display_name": "Molecular vs. Phenotypic Sexing in Red Knots",
+        "doi": "https://doi.org/10.2307/1370083",
+        "cited_by_count": 91
+      },
+      {
+        "id": "https://openalex.org/W2566429213",
+        "display_name": "Estado del Playero Rojizo (Calidris canutus) en el Hemisferio Occidental",
+        "doi": "https://doi.org/10.56178/eh.v28i2.635",
+        "cited_by_count": 0
+      },
+      {
+        "id": "https://openalex.org/W1968999416",
+        "display_name": "Red Knot (Calidris canutus)",
+        "doi": "https://doi.org/10.2173/bna.redkno.02",
+        "cited_by_count": 21
+      },
+      {
+        "id": "https://openalex.org/W3084093673",
+        "display_name": "Red Knot (Calidris canutus)",
+        "doi": "https://doi.org/10.2173/bna.563",
+        "cited_by_count": 16
+      },
+      {
+        "id": "https://openalex.org/W2735408189",
+        "display_name": "Shorebirds – red knot",
+        "doi": null,
+        "cited_by_count": 0
+      },
+      {
+        "id": "https://openalex.org/W4235946194",
+        "display_name": "Migration of Red Knots",
+        "doi": "https://doi.org/10.1890/0012-9623-91.2.212",
+        "cited_by_count": 0
+      }
+    ]
+  },
+  "RelayCaching": {
+    "url": "https://api.openalex.org/works?filter=title.search%3ARelayCaching&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": [
+      {
+        "id": "https://openalex.org/W7138072962",
+        "display_name": "RelayCaching: Accelerating LLM Collaboration via Decoding KV Cache Reuse",
+        "doi": "https://doi.org/10.48550/arxiv.2603.13289",
+        "cited_by_count": 11
+      }
+    ]
+  },
+  "CacheFusion:": {
+    "url": "https://api.openalex.org/works?filter=title.search%3ACacheFusion%3A&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+    "works": []
+  }
+}

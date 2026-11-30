@@ -1,0 +1,83 @@
+{
+  "CacheClip": [],
+  "HyperRAG": [
+    {
+      "id": "https://openalex.org/W7129353021",
+      "display_name": "HyperRAG: Reasoning N-ary Facts over Hypergraphs for Retrieval Augmented Generation",
+      "cited_by_count": 10,
+      "doi": "https://doi.org/10.1145/3774904.3792710"
+    },
+    {
+      "id": "https://openalex.org/W7224614506",
+      "display_name": "HyperRAG-IHM: Incremental Hyperedge Maintenance for Hypergraph RAG under Corpus Expansion",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.18653/2026.emnlp-main.898"
+    },
+    {
+      "id": "https://openalex.org/W4415976155",
+      "display_name": "HyperRAG: Enhancing Quality-Efficiency Tradeoffs in Retrieval-Augmented Generation with Reranker KV-Cache Reuse",
+      "cited_by_count": 21,
+      "doi": "https://doi.org/10.48550/arxiv.2504.02921"
+    }
+  ],
+  "Fine-Tuning a KV Cache Concatenation": [
+    {
+      "id": "https://openalex.org/W7212178795",
+      "display_name": "Fine-Tuning a KV Cache Concatenation-Aware Model or Recomputing KV Caches? Why Not Both?",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.48550/arxiv.2609.09768"
+    }
+  ],
+  "Shared Disk KV Cache Management": [
+    {
+      "id": "https://openalex.org/W4416541269",
+      "display_name": "Shared Disk KV Cache Management for Efficient Multi-Instance Inference in RAG-Powered LLMs",
+      "cited_by_count": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2504.11765"
+    },
+    {
+      "id": "https://openalex.org/W4413360541",
+      "display_name": "Disk-Based Shared KV Cache Management for Fast Inference in Multi-Instance LLM RAG Systems",
+      "cited_by_count": 4,
+      "doi": "https://doi.org/10.1109/cloud67622.2025.00029"
+    }
+  ],
+  "Inference Scaling for Bridging Retrieval": [
+    {
+      "id": "https://openalex.org/W4411120132",
+      "display_name": "Inference Scaling for Bridging Retrieval and Augmented Generation",
+      "cited_by_count": 12,
+      "doi": "https://doi.org/10.18653/v1/2025.findings-naacl.409"
+    }
+  ],
+  "Block-Attention for Efficient RAG": [],
+  "RAGO: Systematic": [
+    {
+      "id": "https://openalex.org/W4411486143",
+      "display_name": "RAGO: Systematic Performance Optimization for Retrieval-Augmented Generation Serving",
+      "cited_by_count": 59,
+      "doi": "https://doi.org/10.1145/3695053.3731093"
+    }
+  ],
+  "CachED:": [
+    {
+      "id": "https://openalex.org/W2107203691",
+      "display_name": "To Cache or Not To Cache?",
+      "cited_by_count": 93,
+      "doi": "https://doi.org/10.1109/infcom.2009.5061926"
+    },
+    {
+      "id": "https://openalex.org/W2294693415",
+      "display_name": "Cache Memories",
+      "cited_by_count": 1923,
+      "doi": "https://doi.org/10.1145/356887.356892"
+    },
+    {
+      "id": "https://openalex.org/W2107248536",
+      "display_name": "To Cache or Not to Cache: The 3G Case",
+      "cited_by_count": 181,
+      "doi": "https://doi.org/10.1109/mic.2010.154"
+    }
+  ],
+  "RAGBoost": []
+}

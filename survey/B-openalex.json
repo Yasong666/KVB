@@ -1,0 +1,62 @@
+﻿[
+    {
+        "id":  "https://openalex.org/W4391591762",
+        "display_name":  "InferCept: Efficient Intercept Support for Augmented Large Language Model Inference",
+        "doi":  "https://doi.org/10.48550/arxiv.2402.01869",
+        "cited_by_count":  110
+    },
+    {
+        "id":  "https://openalex.org/W4412887830",
+        "display_name":  "KVPR: Efficient LLM Inference with I/O-Aware KV Cache Partial Recomputation",
+        "doi":  "https://doi.org/10.18653/v1/2025.findings-acl.997",
+        "cited_by_count":  38
+    },
+    {
+        "id":  "https://openalex.org/W4401211590",
+        "display_name":  "ALISA: Accelerating Large Language Model Inference via Sparsity-Aware KV Caching",
+        "doi":  "https://doi.org/10.1109/isca59077.2024.00077",
+        "cited_by_count":  102
+    },
+    {
+        "id":  "https://openalex.org/W4401176373",
+        "display_name":  "CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving",
+        "doi":  "https://doi.org/10.1145/3651890.3672274",
+        "cited_by_count":  466
+    },
+    {
+        "id":  "https://openalex.org/W4376167141",
+        "display_name":  "Fast Distributed Inference Serving for Large Language Models",
+        "doi":  "https://doi.org/10.48550/arxiv.2305.05920",
+        "cited_by_count":  367
+    },
+    {
+        "id":  "https://openalex.org/W4416954980",
+        "display_name":  "SIMPLE: Disaggregating Sampling from GPU Inference into a Decision Plane for Faster Distributed LLM Serving",
+        "doi":  "https://doi.org/10.48550/arxiv.2512.00719",
+        "cited_by_count":  1
+    },
+    {
+        "id":  "https://openalex.org/W4387321091",
+        "display_name":  "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+        "doi":  "https://doi.org/10.1145/3600006.3613165",
+        "cited_by_count":  11598
+    },
+    {
+        "id":  "https://openalex.org/W4392488876",
+        "display_name":  "DéjàVu: KV-cache Streaming for Fast, Fault-tolerant Generative LLM Serving",
+        "doi":  "https://doi.org/10.48550/arxiv.2403.01876",
+        "cited_by_count":  101
+    },
+    {
+        "id":  "https://openalex.org/W4414371540",
+        "display_name":  "RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation",
+        "doi":  "https://doi.org/10.1145/3768628",
+        "cited_by_count":  325
+    },
+    {
+        "id":  "https://openalex.org/W7127607560",
+        "display_name":  "ProphetKV: User-Query-Driven Selective Recomputation for Efficient KV Cache Reuse in Retrieval-Augmented Generation",
+        "doi":  "https://doi.org/10.48550/arxiv.2602.02579",
+        "cited_by_count":  24
+    }
+]

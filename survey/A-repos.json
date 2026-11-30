@@ -1,0 +1,74 @@
+{
+  "LMCache/LMCache": {
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "date": "2026-11-30T15:49:55Z",
+    "desc": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
+    "readme": "<div align=\"center\">\n  <p align=\"center\">\n    <img src=\"asset/logo.png\" alt=\"lmcache logo\" width=\"45%\">\n  </p>\n  <h3 align=\"center\">\n    A KV Cache Management Layer for Scalable LLM Inference\n  </h3>\n    <hr width=\"78%\">\n\n  <h3 align=\"center\">\n    <a href=\"https://blog.lmcache.ai/\">Blog</a> |\n    <a href=\"https://docs.lmcache.ai/\">Documentation</a> |\n    <a href=\"https://docs.lmcache.ai/community/faq.html\">FAQ</a> |\n    <a href=\"https://join.slack.com/t/lmcacheworkspace/shared_invite/zt-3zxjao8h0-lRfBfnLqbALOtLsWn2ITxA\">Join Slack</a> |\n    <a href=\"https://docs.lmcache.ai/community/meetings.html\">Community Meeting</a> |\n    <a href=\"https://github.com/LMCache/LMCache/issues/2923\">Roadmap</a>\n  </h3>\n\n  [![GitHub Repo stars](https://img.shields.io/github/stars/LMCache/LMCache?style=flat&logo=github)](https://github.com/LMCache/LMCache/stargazers)\n  [![PyPI](https://img.shields.io/pypi/v/"
+  },
+  "DerekHJH/epic": {
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "date": "2026-11-16T11:26:26Z",
+    "desc": null,
+    "readme": "# EPIC README\n\nFollowing CacheBlend, we implemented a demonstration system based on vLLM. This prototype focuses solely on functionality rather than performance. At present, we have open-sourced only the demo system. Our full production system—similar in nature to LMCache—is still under active development, and we plan to open-source it as well once it reaches a stable stage.\n\nFor convenience, you may compare (diff) this project with vLLM 0.7.0 to quickly identify the modifications we introduced.\n\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/vllm-project/vllm/main/docs/source/assets/logos/vllm-logo-text-dark.png\">\n    <img alt=\"vLLM\" src=\"https://raw.githubusercontent.com/vllm-project/vllm/main/docs/source/assets/logos/vllm-logo-text-light.png\" width=55%>\n  </picture>\n</p>\n\n<h3 align=\"center\">\nEasy, fast, and ch"
+  },
+  "sands-lab/ACache": {
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "date": "2026-09-27T19:24:19Z",
+    "desc": "Official implementation of \"Affix Cache for Diffusion Large Language Models\".",
+    "readme": "# ACache\n\nOfficial code for [Affix Cache for Diffusion Large Language Models](https://arxiv.org/abs/2608.26140).\n\nACache enables affix-cache acceleration for diffusion large language models\n(DLLMs). Prompts often share text spans such as system prompts, few-shot\nexamples, or instructions, and these spans can appear before, between, or after\nthe request-specific content. With bidirectional attention, reusing their KV\ncache directly becomes stale, while recomputing it for every request is\nexpensive. ACache identifies a small request-specific set of **Anchor tokens**\ninside the shared affix, recomputes only their KV states, and reuses the rest\nof the affix cache.\n\n<p align=\"center\">\n  <img src=\"assets/ARvsDLLM.png\" alt=\"ACache comparison with AR LLMs and DLLMs\" width=\"100%\">\n</p>\n\nThe code supports LLaDA (`GSAI-ML/LLaDA-8B-Instruct`) and Dream\n(`Dream-org/Dream-v0-Instruct-7B`) on GSM8K, MB"
+  },
+  "uYanJX/QCFuse": {
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "date": "2026-10-08T07:28:18Z",
+    "desc": "SGLang implementation of \"QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving\"",
+    "readme": "<table align=\"center\">\n  <tr>\n    <td align=\"center\" valign=\"middle\" width=\"84\">\n      <img src=\"md/kv_fusion_icon_editable.svg\" alt=\"QCFuse icon\" width=\"68\">\n    </td>\n    <td valign=\"middle\">\n      <h1>\n        <strong>QCFuse</strong>: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving\n      </h1>\n    </td>\n  </tr>\n</table>\n\n<p align=\"center\">\n  <a href=\"https://arxiv.org/abs/2606.05875\"><img src=\"https://img.shields.io/badge/arXiv-2606.05875-b31b1b.svg\" alt=\"arXiv\"></a>\n  <a href=\"https://github.com/sgl-project/sglang/releases/tag/v0.5.4\"><img src=\"https://img.shields.io/badge/SGLang-v0.5.4-blue.svg\" alt=\"SGLang v0.5.4\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-Apache%202.0-blue.svg\" alt=\"Apache License 2.0\"></a>\n</p>\n\nQCFuse is a **compressed-view, query-aware KV cache fusion** system for\nefficient long-context RAG generation. It uses"
+  },
+  "bysensa/kvshare": {
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "date": "2026-11-15T14:18:22Z",
+    "desc": null,
+    "readme": "# kvshare\n\nOne [SurrealKV](https://github.com/surrealdb/surrealkv) database shared by several\nprocesses on one machine, behind SurrealKV's own API.\n\nSurrealKV lets one process open a database: opening takes an exclusive `flock` on\n`<db>/LOCK`. kvshare turns that lock into an election. The process that opens the\ndatabase owns it and serves it on a Unix socket, whose path it leaves in the\ndatabase's directory. A process that finds the database locked connects to that socket\nand works through the owner. When the owner exits or\ndies, the kernel releases its lock, its clients lose their connection, and the next\nprocess to open the database becomes the owner.\n\n```rust\nuse kvshare::TreeBuilder;\n\nasync fn example() -> kvshare::Result<()> {\n    // Every process runs the same code; the first to open the database owns it.\n    let tree = TreeBuilder::new()\n        .with_path(\"/var/lib/app/db\".into()"
+  },
+  "yezhe2021/kvshare": {
+    "license": null,
+    "date": "2026-09-09T12:09:37Z",
+    "desc": null,
+    "readme": "# kvshare\nhello everyone\n"
+  },
+  "Tatzhiro/KVShare": {
+    "license": null,
+    "date": "2026-08-05T03:29:11Z",
+    "desc": null,
+    "readme": "# KVShare\n\nExperiments with KV-cache sharing mechanisms from recent literature.\n\n## Layout\n\n```\npapers/         Papers for the methods under study\nthird_party/    Reference implementations, pinned as git submodules (each a fork we can patch)\nexperiments/    Our scripts/configs that drive each method\nscripts/        Environment setup helpers\nenv/            Server-specific configuration (e.g. per-host module loads)\nvenvs/          Per-method Python virtualenvs (gitignored)\n```\n\n## Cloning\n\n```\ngit clone --recurse-submodules <this repo>\n# or, after a plain clone:\ngit submodule update --init\n```\n\n## Methods\n\n### CacheBlend (EuroSys '25)\n\n- Paper: [papers/cacheblend_eurosys25.pdf](papers/cacheblend_eurosys25.pdf) / [arXiv:2405.16444](https://arxiv.org/abs/2405.16444)\n- Code: [third_party/CacheBlend](third_party/CacheBlend) — submodule of our fork\n  [Tatzhiro/CacheBlend](https://github.com/Ta"
+  }
+}
